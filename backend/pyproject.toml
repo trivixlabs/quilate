@@ -4,8 +4,8 @@ version = "0.1.0"
 license = "AGPL-3.0-or-later"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-  "fastapi", "uvicorn[standard]", "apscheduler>=3,<4", "ccxt", "telethon", "anthropic",
-  "pydantic>=2", "keyring", "httpx", "sqlite-vec", "sentence-transformers",
+  "fastapi", "uvicorn[standard]", "apscheduler>=3.11.4,<4", "ccxt", "telethon", "anthropic",
+  "pydantic>=2.14.4", "keyring", "httpx", "sqlite-vec", "sentence-transformers",
   "mlx-whisper", "yt-dlp", "trafilatura",
 ]
 
